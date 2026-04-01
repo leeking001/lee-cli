@@ -1,0 +1,13 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+*.log
+.vscode/
+.idea/
+dist/
+build/
+coverage/
+lee-cli-dist/
+lee-cli-dist.zip
+*.tgz

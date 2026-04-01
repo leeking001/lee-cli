@@ -1,0 +1,57 @@
+{
+  "name": "@leeking001/lee-cli",
+  "version": "1.0.0",
+  "description": "Personal AI assistant CLI with weather jokes, news, work summary, learning resources, and todo management",
+  "type": "module",
+  "main": "bin/lee-cli.js",
+  "bin": {
+    "lee-cli": "./bin/lee-cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leeking001/lee-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leeking001/lee-cli/issues"
+  },
+  "homepage": "https://github.com/leeking001/lee-cli#readme",
+  "scripts": {
+    "start": "node bin/lee-cli.js",
+    "link": "npm link",
+    "prepublishOnly": "echo '请确保已设置 ANTHROPIC_API_KEY 环境变量'"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "assistant",
+    "claude",
+    "anthropic",
+    "weather",
+    "news",
+    "productivity",
+    "todo",
+    "learning",
+    "ai-tools"
+  ],
+  "author": "李池明 <leeking001@example.com>",
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "QUICKSTART.md",
+    ".env.example"
+  ],
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.81.0",
+    "axios": "^1.6.7",
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "ora": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
